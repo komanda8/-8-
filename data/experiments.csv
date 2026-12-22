@@ -1,0 +1,6 @@
+experiment_id,started_at,description,raw_data,video_ids
+EXP-00_PARTICLES,2026-12-21T14:36:00+03:00,Оцифровка размеров гранул кофе с микроскопа (калибровка MOVI0010 + 6 уникальных кадров),data/raw/microscope_frames/,NA
+EXP-00_TRIAL,PENDING,Пробный запуск стенда (не включается в основную серию),PENDING,NA
+EXP-01,PENDING,Основная серия: крупная фракция (прогоны 1-3),PENDING,VID-01
+EXP-02,PENDING,Основная серия: мелкая фракция (прогоны 1-3),PENDING,NA
+EXP-03_CTRL,PENDING,Контрольный прогон с учётом остатков в податчике и на стенках,PENDING,NA
